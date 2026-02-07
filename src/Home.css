@@ -1,0 +1,14 @@
+
+.student-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+
+}
+.app-name{
+    text-align: center;
+}
+.app-description{
+    text-align: center;
+}
